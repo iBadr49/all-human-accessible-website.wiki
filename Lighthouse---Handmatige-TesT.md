@@ -22,8 +22,8 @@ De interactieve elementen op de website (linkjes, knoppen en buttons) zijn wel g
 Ik zie nu dat mijn website niet helemaal lekker is opgebouwd volgens de HTML hierarchy, ik heb 2x H1 gebruikt en van h2 naar h4 gesprongen!! Dat ga ik nog aanpassen.
 
 ## Kleur Contrast
-![image](https://user-images.githubusercontent.com/112857932/199224620-df4a2d78-e224-495b-bb08-8232aab527e7.png)
-![image](https://user-images.githubusercontent.com/112857932/199224798-c453ce04-82bf-4994-a14e-3186fa594dba.png)
+<img src="https://user-images.githubusercontent.com/112857932/199224620-df4a2d78-e224-495b-bb08-8232aab527e7.png" width="30%">
+<img src="https://user-images.githubusercontent.com/112857932/199224798-c453ce04-82bf-4994-a14e-3186fa594dba.png" width="30%">
 
 
 ***
