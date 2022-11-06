@@ -51,6 +51,11 @@ Hier stukje Html code: <br>
 
 ```
 
+### Resultaat
+
+![image](https://user-images.githubusercontent.com/112857932/200172030-3e5d919a-8c65-403e-b1de-504a6e8e600c.png)
+
+
 # Ontwerpen
 
 Ik heb wat kleine changes gemaakt in mijn pagina's, eigenlijk ik heb niet veel veranderd in mijn 2de versie, het enige wat ik kon doen is een Chat en mijn website responsive maken. Dus nu is hij wel toegankelijk.
