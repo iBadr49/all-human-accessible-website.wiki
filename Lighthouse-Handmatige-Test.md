@@ -1,4 +1,5 @@
-# Lighthouse test
+# Analyse 
+## Lighthouse test
 
 <img src="https://user-images.githubusercontent.com/112857932/199212984-5e905538-7b42-47c9-b757-2d34747d7d3d.png" >
 
@@ -30,9 +31,42 @@ Ik zie nu dat mijn website niet helemaal lekker is opgebouwd volgens de HTML hie
 De kleurcontrast van je website is heel belangrijk voor de toegankelijkheid, ik heb een test gedaan en boven zie je de resultaat. <br>
 Nou de 1st is niet goed, ik kon wel een de achtergrond veranderen zoals de origineel vinimini website misschien zou dat een oplossing zijn. En de 2de is wel goed.
 
+# Bouwen
+
+Ik heb een chat onderaan mijn proces pagina gemaakt, dat heb ik met html/css en een stukje Js gemaakt. <br>
+Hier stukje Html code: <br>
+
+```
+    </div>
+    <button class="open-button" onclick="openForm()">Chat</button>
+    <div class="chat-popup" id="myForm">
+      <form action="/action_page.php" class="form-container">
+        <h3>Chat</h3>
+        <label for="msg"><b>Groep</b></label>
+        <textarea placeholder="Type message.." name="msg" required></textarea>
+        <button type="submit" class="btn">Send</button>
+        <button type="button" class="btn cancel" onclick="closeForm()">Close</button>
+      </form>
+    </div>
+
+```
+
+# Ontwerpen
+
+Ik heb wat kleine changes gemaakt in mijn pagina's, eigenlijk ik heb niet veel veranderd in mijn 2de versie, het enige wat ik kon doen is een Chat en mijn website responsive maken. Dus nu is hij wel toegankelijk.
+
+
+# Integreren
+
+Mijn website of resultaat kan je op mijn Github Page makkelijk vinden.
+
+# Testen
+
+Dat heeft eigenlijk mijn Opdracht gever gedaan tijdens het review afgelopen vrijdag, ik heb wat feedback gekregen, belangrijkste feedback was van koop hij zei "Progressive discloser"! Betekenis gaan jullie zien in mijn 3de VERSIE. 
+
 
 # Conclusie
-Met een Accessibility van 95% en uit de handmatige test kan er nog heel veel verbeterd worden aan mijn vinimini website. Zoals de screenreader om door de pagina te kunnen tabben kan beter, de hiërarchie klopt niet, kleur contrast kan nog beter etc. 
+Met een Accessibility van 95% en uit de handmatige test kan en de feedback die ik tijdens de review heb gekregen, moet er nog heel veel verbeterd worden aan mijn vinimini website. Zoals de screenreader om door de pagina te kunnen tabben kan beter, de hiërarchie klopt niet, kleur contrast kan nog beter etc. 
 
 
  
